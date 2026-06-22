@@ -1,5 +1,5 @@
 ## Livox_mapping
-Livox_mapping is a mapping package for Livox LiDARs. 
+Livox_mapping is a mapping package for Livox LiDARs.
 The package currently contains the basic functions of low-speed mapping.
 
 <div align="center">
@@ -23,8 +23,8 @@ Follow [PCL Installation](http://www.pointclouds.org/downloads/linux.html).
 Follow [Eigen Installation](http://eigen.tuxfamily.org/index.php?title=Main_Page).
 Follow [openCV Installation](https://opencv.org/releases/).
 
-### 1.3. **livox_ros_driver**
-Follow [livox_ros_driver Installation](https://github.com/Livox-SDK/livox_ros_driver).
+### 1.3. **livox_ros_driver2**
+Follow [livox_ros_driver2 Installation](https://github.com/Livox-SDK/livox_ros_driver2).
 
 
 ## 2. Build
@@ -47,7 +47,7 @@ Connect to your PC to Livox LiDAR (mid40) by following  [Livox-ros-driver instal
     ....
     roslaunch livox_mapping mapping_mid.launch
     roslaunch livox_ros_driver livox_lidar.launch
-    
+
 ```
 ### 3.2 Livox Horizon
 Connect to your PC to Livox LiDAR (Horizon) by following  [Livox-ros-driver installation](https://github.com/Livox-SDK/livox_ros_driver), then
@@ -55,7 +55,15 @@ Connect to your PC to Livox LiDAR (Horizon) by following  [Livox-ros-driver inst
     ....
     roslaunch livox_mapping mapping_horizon.launch
     roslaunch livox_ros_driver livox_lidar_msg.launch
-    
+
+```
+### 3.3 Livox MID-360
+Connect to your PC to Livox LiDAR (Horizon) by following  [Livox-ros-driver2 installation](https://github.com/Livox-SDK/livox_ros_driver2), then
+```
+    ....
+    roslaunch livox_mapping mapping_mid.launch
+    roslaunch livox_ros_drive2 msg_MID360.launch
+
 ```
 ## 4. Rosbag Example
 ### 4.1 Livox Mid-40 rosbag
@@ -64,7 +72,7 @@ Connect to your PC to Livox LiDAR (Horizon) by following  [Livox-ros-driver inst
 
 <div align="center"><img src="doc/results/mid40_outdoor.png" width=90% /></div>
 
-Download [mid40_hall_example](https://terra-1-g.djicdn.com/65c028cd298f4669a7f0e40e50ba1131/Showcase/mid40_hall_example.bag) or [mid40_outdoor](https://terra-1-g.djicdn.com/65c028cd298f4669a7f0e40e50ba1131/Showcase/mid40_outdoor.bag) 
+Download [mid40_hall_example](https://terra-1-g.djicdn.com/65c028cd298f4669a7f0e40e50ba1131/Showcase/mid40_hall_example.bag) or [mid40_outdoor](https://terra-1-g.djicdn.com/65c028cd298f4669a7f0e40e50ba1131/Showcase/mid40_outdoor.bag)
 and then
 ```
 roslaunch livox_mapping mapping_mid.launch
@@ -87,7 +95,7 @@ rosbag play YOUR_DOWNLOADED.bag
 
 <div align="center"><img src="doc/results/horizon_parking_01.png" width=90% /></div>
 
-Download [horizon_parking](https://terra-1-g.djicdn.com/65c028cd298f4669a7f0e40e50ba1131/Showcase/horizon_parking.bag) or [horizon_outdoor](https://terra-1-g.djicdn.com/65c028cd298f4669a7f0e40e50ba1131/Showcase/horizon_outdoor.bag) 
+Download [horizon_parking](https://terra-1-g.djicdn.com/65c028cd298f4669a7f0e40e50ba1131/Showcase/horizon_parking.bag) or [horizon_outdoor](https://terra-1-g.djicdn.com/65c028cd298f4669a7f0e40e50ba1131/Showcase/horizon_outdoor.bag)
 and then
 ```
 roslaunch livox_mapping mapping_horizon.launch

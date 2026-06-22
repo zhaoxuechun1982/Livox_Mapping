@@ -22,7 +22,7 @@ find_package(catkin REQUIRED COMPONENTS
   std_msgs
   pcl_ros
   tf
-  livox_ros_driver
+  livox_ros_driver2
   )
 
 find_package(Eigen3 REQUIRED)
@@ -30,7 +30,7 @@ find_package(PCL REQUIRED)
 find_package(OpenCV REQUIRED)
 
 include_directories(
-	${catkin_INCLUDE_DIRS} 
+	${catkin_INCLUDE_DIRS}
         ${EIGEN3_INCLUDE_DIR}
 	${PCL_INCLUDE_DIRS})
 
